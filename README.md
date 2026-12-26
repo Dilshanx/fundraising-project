@@ -1,8 +1,24 @@
-# React + Vite
+# Fundraising Platform — Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Full-stack crowdfunding and donation web application built with **React**, **Vite**, **Tailwind CSS**, **shadcn/ui**, and dual **Stripe / PayPal** checkout flows.
 
-Currently, two official plugins are available:
+**Companion Backend:** [Dilshanx/fundraising-project-backend](https://github.com/Dilshanx/fundraising-project-backend)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
+
+### Key Features
+- **Campaign Management:** Explore, create, edit, and track fundraising campaigns with public campaign details, donor lists, and comments.
+- **Multi-Provider Payments:** Integrated Stripe (`@stripe/react-stripe-js`) and PayPal checkout flows with processing and confirmation states.
+- **Dashboards & Analytics:** Dedicated fundraiser and admin dashboards with Recharts reporting, engagement tools, security/compliance views, and support tickets.
+- **Authentication & Verification:** Registration, login, email verification, password reset, and user profile management.
+
+### Tech Stack
+- **Frontend:** React 18, Vite, React Router v7, Axios
+- **UI & Charts:** Tailwind CSS, Radix UI / shadcn/ui, Framer Motion, Recharts, Lucide React
+- **Payments:** Stripe JS & React Stripe JS, PayPal Checkout
+
+### Getting Started
+```bash
+npm install
+npm run dev
+```
